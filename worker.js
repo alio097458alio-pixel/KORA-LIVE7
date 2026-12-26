@@ -25,7 +25,7 @@ export default {
     const all = [];
     for (let page = 1; page <= 3; page++) {
       const r = await fetch(`https://${HOST}/matches?page=${page}`, {
-        headers: { 'x-rapidapi-host': HOST, 'x-rapidapi-key': env.RAPIDAPI_KEY }
+        headers: { 'x-rapidapi-host': HOST, 'x-rapidapi-key': env.f21513f461mshbb73f8a3498b762p1c3613jsnf7e9a449c881 }
       });
       if (!r.ok) return Response.json({ error: r.status }, { status: 502 });
       const d = await r.json();
